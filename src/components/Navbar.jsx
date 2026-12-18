@@ -130,11 +130,11 @@ export default function Navbar() {
             Contact
           </a>
           <a
-            href={conference.previousEditionUrl || "https://ieeexplore.ieee.org/xpl/conhome/1849209/all-proceedings"}
+            href="https://icrtec2023.vercel.app"
             target="_blank"
             rel="noreferrer"
             className="nav-link nav-link-external"
-            title="ICRTEC 2023 Proceedings on IEEE Xplore"
+            title="ICRTEC 2023 Website"
           >
             ICRTEC 2023 <ArrowUpRight size={12} className="nav-external-icon" />
           </a>
@@ -204,12 +204,12 @@ export default function Navbar() {
                 Contact Secretariat
               </a>
               <a 
-                href={conference.previousEditionUrl || "https://ieeexplore.ieee.org/xpl/conhome/1849209/all-proceedings"} 
+                href="https://icrtec2023.vercel.app" 
                 target="_blank" 
                 rel="noreferrer" 
                 className="mobile-nav-item mobile-external-item"
               >
-                ICRTEC 2023 (IEEE Xplore) <ArrowUpRight size={14} />
+                ICRTEC 2023 <ArrowUpRight size={14} />
               </a>
             </div>
 
